@@ -9,9 +9,3 @@ vizinhanca.grid=function(dados){
   return("NÃO")}
   if(dados.biorregiao==dados.world.clim) {return(median(dados.biorregiao))}
 
-
----Finalização---
-arquivo_final <- arquivo_final.csv(fronteiras, ambiental)
-figura <- plot(biorregioes,
-		(biorregioes$fronteiras,
-		  0 = green, 1 = red))
